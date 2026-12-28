@@ -2,6 +2,18 @@
 
 A personal hackathon toolkit for Codex and T3 Code. Start with a judging criterion, choose a visible result and rehearse it before adding features.
 
+## Analizar un hackatón con Codex
+
+Abre HAE-OS en Codex o T3 Code. Copia uno de estos mensajes en el chat. Adjunta las bases o pega el enlace oficial.
+
+- **Para entender las reglas:** «Usa $hackathon-analyst para analizar las bases adjuntas. Dime qué es obligatorio, cómo puntúan y qué riesgos hay».
+- **Para decidir qué construir:** «Usa $hackathon-analyst y $ask con estas bases. Hazme preguntas con opciones y recomienda una antes de planear».
+- **Para practicar sin archivos:** «Lee docs/ANALYST-EXAMPLE.md y usa $ask para guiarme en esta práctica histórica».
+
+El análisis devuelve un informe en español. La entrevista solo pregunta por decisiones pendientes. Estos mensajes no envían una candidatura. Si el selector no muestra la habilidad, abre un chat nuevo en el proyecto o escribe «Lee .agents/skills/hackathon-analyst/SKILL.md y sigue sus instrucciones». La habilidad ask se instala por separado en cada equipo.
+
+[Ver un análisis de ejemplo](docs/ANALYST-EXAMPLE.md)
+
 ## First run
 
 Open this folder in T3 Code and ask in Spanish:
@@ -57,3 +69,32 @@ Desde la carpeta HAE-OS, ejecuta cada paso por separado. Antes de publicar, revi
 4. `git commit -m "Documentar comandos de HAE-OS"` guarda una versión local. Cambia el mensaje entre comillas para describir tu trabajo.
 5. `git push origin main` sube los cambios guardados de la rama principal a GitHub. Si Git rechaza la subida, revisa el motivo antes de continuar.
 6. `git pull --ff-only origin main` descarga cambios que ya están en GitHub y actualiza tu rama actual si puede hacerlo sin mezclar historiales. Úsalo en **main** cuando no tengas cambios pendientes y quieras actualizar tu copia.
+
+## Verificar las reglas de un evento
+
+En el chat de HAE-OS escribe «Usa $hackathon-analyst para revisar estas bases. Consulta fuentes oficiales, guarda la lista por evento y dime qué falta». Añade el enlace o archivo. El analista investiga y prepara datos. La herramienta local compara esos datos y genera la lista. No comprueba por sí sola que un enlace sea oficial.
+
+Desde la carpeta HAE-OS puedes usar estos comandos:
+
+| Comando | Qué hace |
+|---|---|
+| `node rules.mjs examples/nasa.json` | Reproduce el ejemplo histórico sin internet. Muestra el resumen y guarda reglas.md y estado.json en eventos/nasa-space-apps/2024/connected-earth/. Si cambia el informe, conserva la versión anterior de la lista. Para otro evento sustituye examples/nasa.json por su archivo preparado. |
+| `node --test rules.test.mjs` | Comprueba los seis casos de gestión de reglas sin contactar con la NASA. Espera seis pruebas aprobadas. |
+| `node --test hae.test.mjs rules.test.mjs` | Ejecuta también las tres pruebas del planificador. Espera nueve aprobadas. |
+| `python tools/progress_check.py` | Con Python 3 instalado, ejecuta las verificaciones de progress.json y actualiza ese registro. Revisa los comandos de verificación antes de ejecutarlos. |
+
+Guarda los avances como note y proof en los datos de entrada. Usa reviewed únicamente al revisar la evidencia. La lista se regenera, así que no edites directamente las filas. Mantén en privado tus archivos de evento. [Resultados de las pruebas](docs/ANALYST-CHECKS.md).
+
+## Simulación guiada con ASK
+
+En el chat del proyecto escribe «Usa $hackathon-analyst y $ask para revisar estas bases» y añade el enlace. Al final de cada etapa el agente debe mostrarte el resultado, hacer una pregunta y esperar. Puedes avanzar, pedir cambios o pausar. Esta pausa depende de las instrucciones de Codex. Los comandos de terminal solo calculan resultados.
+
+Desde HAE-OS, genera primero la lista de la NASA con el comando de la sección anterior.
+
+| Comando | Para qué sirve |
+|---|---|
+| `node analyst.mjs eventos/nasa-space-apps/2024/connected-earth/estado.json examples/simulation.json` | Reproduce la decisión histórica de EarthTime con dos horas. Muestra opciones, fuentes, tareas y recortes sin cambiar archivos. Para otro reto usa su estado y una propuesta preparada por el analista. |
+| `node --test analyst.test.mjs` | Verifica cuatro casos de elección, tiempo, evidencia y conflictos. |
+| `node --test hae.test.mjs rules.test.mjs analyst.test.mjs` | Comprueba las trece pruebas del proyecto sin usar internet. |
+
+El analista investiga y redacta las propuestas. El programa comprueba sus datos y calcula el tiempo. Una elección vacía (null) deja el plan en espera.

@@ -1,0 +1,71 @@
+{
+  "key": "nasa-space-apps/2024/connected-earth",
+  "mode": "histórica",
+  "preferences": "impacto visual e innovación tecnológica, sin instalaciones",
+  "budget": 120,
+  "choice": "a",
+  "options": [
+    {
+      "id": "a",
+      "name": "EarthTime",
+      "rule": "objetivo",
+      "demo": "Deslizar una barra entre imágenes NASA del mismo paisaje y escuchar cómo se relacionan lluvia y vegetación.",
+      "test": "Si la lluvia y las fechas coinciden con las fuentes y se distinguen ambas vistas, pasa. Sin datos, mostrar el vacío.",
+      "reason": "El cambio se ve de inmediato y la barra permite explorar el mismo punto.",
+      "tasks": [
+        [
+          30,
+          "Verificar fechas, imágenes y lluvia"
+        ],
+        [
+          40,
+          "Alinear imágenes y probar la barra"
+        ],
+        [
+          20,
+          "Añadir fuentes y narración"
+        ],
+        [
+          30,
+          "Probar y ensayar"
+        ],
+        [
+          40,
+          "Añadir otro paisaje"
+        ]
+      ],
+      "required": 4
+    },
+    {
+      "id": "b",
+      "name": "Detective del clima",
+      "rule": "formato",
+      "demo": "Elegir el año más seco entre dos vistas satelitales NASA y revelar la lluvia con una explicación narrada.",
+      "test": "La fecha revelada debe corresponder a la menor lluvia medida. Si faltan cifras, omitir el veredicto.",
+      "reason": "El público participa, aunque la comparación visual es menos directa.",
+      "tasks": [
+        [
+          30,
+          "Verificar imágenes y lluvia"
+        ],
+        [
+          30,
+          "Crear la pregunta"
+        ],
+        [
+          30,
+          "Mostrar datos y narrar el resultado"
+        ],
+        [
+          30,
+          "Probar respuestas y ensayar"
+        ],
+        [
+          20,
+          "Añadir otra ronda"
+        ]
+      ],
+      "required": 4
+    }
+  ]
+}

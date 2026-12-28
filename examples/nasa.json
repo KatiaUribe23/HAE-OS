@@ -1,0 +1,120 @@
+{
+  "event": "nasa-space-apps",
+  "year": "2024",
+  "category": "connected-earth",
+  "date": "2026-12-27",
+  "rules": [
+    {
+      "id": "estado",
+      "kind": "Estado",
+      "label": "estado",
+      "sources": [
+        {
+          "year": "2024",
+          "category": "connected-earth",
+          "url": "https://www.nasa.gov/learning-resources/stem-engagement-at-nasa/nasa-international-space-apps-challenge-announces-2024-global-winners/",
+          "section": "Anuncio de ganadores, introducción",
+          "value": "Edición cerrada"
+        }
+      ]
+    },
+    {
+      "id": "formato",
+      "kind": "Obligación",
+      "label": "formato",
+      "sources": [
+        {
+          "year": "2024",
+          "category": "connected-earth",
+          "url": "https://www.spaceappschallenge.org/nasa-space-apps-2024/challenges/imagine-our-connected-earth/",
+          "section": "Details, extracto indexado",
+          "value": "Crear una experiencia audiovisual interactiva"
+        }
+      ]
+    },
+    {
+      "id": "datos",
+      "kind": "Obligación",
+      "label": "datos",
+      "sources": [
+        {
+          "year": "2024",
+          "category": "connected-earth",
+          "url": "https://www.spaceappschallenge.org/nasa-space-apps-2024/challenges/imagine-our-connected-earth/",
+          "section": "Details, extracto indexado",
+          "value": "Integrar imágenes y datos de satélites de observación terrestre de NASA"
+        }
+      ]
+    },
+    {
+      "id": "objetivo",
+      "kind": "Obligación",
+      "label": "objetivo",
+      "sources": [
+        {
+          "year": "2024",
+          "category": "connected-earth",
+          "url": "https://www.spaceappschallenge.org/nasa-space-apps-2024/challenges/imagine-our-connected-earth/",
+          "section": "Details, extracto indexado",
+          "value": "Mostrar cómo los cambios de un sistema afectan a otros sistemas terrestres"
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "kind": "Opción",
+      "label": "web",
+      "sources": [
+        {
+          "year": "2024",
+          "category": "connected-earth",
+          "url": "https://www.spaceappschallenge.org/nasa-space-apps-2024/challenges/imagine-our-connected-earth/",
+          "section": "Details, extracto indexado",
+          "value": "Una experiencia web es un ejemplo de formato"
+        }
+      ]
+    },
+    {
+      "id": "pesos",
+      "kind": "Criterio",
+      "label": "Pesos de evaluación",
+      "sources": [],
+      "note": "Sin confirmar en el extracto de Details ni en el anuncio. Consultar bases completas de 2024."
+    },
+    {
+      "id": "plazo",
+      "kind": "Plazo",
+      "label": "Hora límite y zona",
+      "sources": [],
+      "note": "Sin confirmar en el extracto de Details ni en el anuncio. Consultar bases completas de 2024."
+    },
+    {
+      "id": "edad",
+      "kind": "Elegibilidad",
+      "label": "Restricciones",
+      "sources": [],
+      "note": "Sin confirmar en el extracto de Details ni en el anuncio. Consultar bases completas de 2024."
+    },
+    {
+      "id": "ia",
+      "kind": "IA y simulaciones",
+      "label": "Permisos",
+      "sources": [],
+      "note": "Sin confirmar en el extracto de Details ni en el anuncio. Consultar bases completas de 2024."
+    },
+    {
+      "id": "previo",
+      "kind": "Trabajo previo",
+      "label": "Reutilización",
+      "sources": [],
+      "note": "Sin confirmar en el extracto de Details ni en el anuncio. Consultar bases completas de 2024."
+    },
+    {
+      "id": "desempate",
+      "kind": "Desempate",
+      "label": "Regla",
+      "sources": [],
+      "note": "Sin confirmar en el extracto de Details ni en el anuncio. Consultar bases completas de 2024."
+    }
+  ]
+}

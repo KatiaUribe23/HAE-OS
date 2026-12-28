@@ -1,0 +1,10 @@
+flowchart TD
+ A["Identificar evento, edición y categoría"] --> B["Leer las bases y consultar fuentes oficiales"]
+ B --> C{"¿Qué evidencia existe?"}
+ C -->|Coincide| D["Confirmar y enlazar la sección"]
+ C -->|Falta| E["Marcar pendiente y explicar el vacío"]
+ C -->|Contradictoria| F["Citar ambas versiones y avisar del riesgo"]
+ D --> G["Registrar cumplimiento por separado"]
+ E --> G
+ F --> G
+ G --> H["Guardar lista por evento y resumir en el chat"]

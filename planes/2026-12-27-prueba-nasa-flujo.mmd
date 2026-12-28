@@ -1,0 +1,11 @@
+flowchart TD
+  A["Chat nuevo en HAE-OS"] --> B{"¿Aparece la skill?"}
+  B -->|Sí| C["Invocar desde el selector"]
+  B -->|No| D["Registrar fallo y cargar la guía manualmente"]
+  C --> E{"¿Puede leer la fuente oficial?"}
+  D --> E
+  E -->|No| F["Solicitar el texto y marcar acceso pendiente"]
+  F --> G["Contrastar reglas y propuestas"]
+  E -->|Sí| G
+  G --> H["Responder una pregunta y comprobar la adaptación"]
+  H --> I["Registrar resultados y detenerse antes de construir"]

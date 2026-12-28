@@ -1,0 +1,12 @@
+flowchart TD
+ A["Tu objetivo"] --> B["Coordinador lee la etapa y el historial"]
+ B --> C["Especialistas de la etapa actual"]
+ C --> D["Coordinador verifica fuentes y resume autores y límites"]
+ D --> E["ASK hace una pregunta y espera"]
+ E -->|Aprobar| F["Guardar decisión y habilitar solo la etapa siguiente"]
+ E -->|Ajustar| G["Registrar el cambio y revisar la misma etapa"]
+ G --> C
+ E -->|Pausar o sin respuesta| H["Conservar la pregunta pendiente"]
+ H -->|Retomar| E
+ F -->|Quedan etapas| B
+ F -->|Cierre confirmado| I["Archivar resumen local"]
