@@ -1,3 +1,5 @@
+> Archivo histórico. Este material ya no forma parte de los perfiles activos.
+
 # What to borrow from four prize projects
 
 Selection: two competitions, four public descriptions with an observable input and output. This sample favors hardware. It cannot establish why teams won or which AI assistants they used. Links describe published artifacts, not necessarily the exact code judged. No third-party code was imported.
@@ -20,6 +22,6 @@ GitHub lists these three among the [2025 For the Love of Code winners](https://g
 
 ## Decisions for HAE-OS
 
-The shared unit is one demonstrable action. The [base workflow](../profiles/base.md) ties it to a scoring criterion. Each profile adds a test at a different boundary. Our time boxes, human approvals and failure tests are design choices. These sources give no basis for reproducing a private agent setup.
+The shared unit is one demonstrable action. The [base workflow](../../profiles/base.md) ties it to a scoring criterion. Each profile adds a test at a different boundary. Our time boxes, human approvals and failure tests are design choices. These sources give no basis for reproducing a private agent setup.
 
 Next experiment: run the [sensor rehearsal](DEMO.md) twice, first with replay and then with a device. Record time to first visible result, incorrect states and recovery time. Keep the simpler approach if both satisfy the same rubric. Check event rules before reusing prior work or showing simulated data.

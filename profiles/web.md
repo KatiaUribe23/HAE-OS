@@ -1,3 +1,4 @@
-## Web · BrowseGraph y BuildIn
-- Diseña una sola acción que muestre un resultado y permita revisar su origen.
-- Prueba el flujo desde una ventana nueva. Desconecta la fuente y comprueba que aparezca un aviso legible sin depender del color.
+## Web · Desarrollo de aplicaciones
+- Define quién usará la página y qué acción debe completar. Dibuja el recorrido más corto desde la pantalla inicial hasta el resultado.
+- Prueba en móvil y escritorio, con teclado y en una ventana nueva. Muestra qué pasa durante la carga, sin resultados y si falla la conexión.
+- Si incluye IA, permite revisar la respuesta antes de usarla y ofrece una alternativa cuando el modelo no responda.

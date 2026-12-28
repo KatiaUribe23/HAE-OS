@@ -1,8 +1,10 @@
+> Archivo histórico. Este material ya no forma parte de los perfiles activos.
+
 # Rehearsal · sensor fault in six hours
 
 Hypothetical rubric: reliability has the highest weight. Confirm actual rules before using this scenario. No hardware or model has been tested.
 
-Run `node hae.mjs init iot ai-ml`. A student disconnects a classroom sensor. The display explains why the reading is unavailable and shows the relevant manual entry.
+A student disconnects a classroom sensor. The display explains why the reading is unavailable and shows the relevant manual entry.
 
 | Time | Task | Evidence to collect |
 | --- | --- | --- |

@@ -9,8 +9,8 @@
         "node --test rules.test.mjs"
       ],
       "passes": true,
-      "verified_at": "2026-12-28T04:52:01Z",
-      "commit": "181e77e+changes"
+      "verified_at": "2026-12-28T04:58:46Z",
+      "commit": "6beaa67+changes"
     },
     {
       "key": "ANALYST-1",
@@ -20,8 +20,19 @@
         "node --test analyst.test.mjs"
       ],
       "passes": true,
-      "verified_at": "2026-12-28T04:52:01Z",
-      "commit": "181e77e+changes"
+      "verified_at": "2026-12-28T04:58:46Z",
+      "commit": "6beaa67+changes"
+    },
+    {
+      "key": "COORD-1",
+      "title": "Recuperar etapa, autores y pregunta entre procesos",
+      "state": "done",
+      "verify": [
+        "node --test coordinator.test.mjs"
+      ],
+      "passes": true,
+      "verified_at": "2026-12-28T04:58:46Z",
+      "commit": "6beaa67+changes"
     }
   ]
 }
