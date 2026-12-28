@@ -1,2 +1,2 @@
 # HAE-OS
-Agents for Hackatons Environment :)
+Agents for Hackathons Environment :)
